@@ -1,4 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Day 4: Random Quote Generator ✨
+
+Day 4 of my **14-day React/Next.js practice challenge** comparison with ChatGPT 5.0.  
+My version : 
+<img width="1278" height="590" alt="image" src="https://github.com/user-attachments/assets/6e44d797-c975-4376-a715-58e1714abddd" />
+
+GPT version:
+<img width="1278" height="571" alt="image" src="https://github.com/user-attachments/assets/eb6d71e0-2e38-43de-b9eb-781baeffb911" />
+
+
+This project is a simple **Random Quote Generator** that displays motivational quotes and changes them at the click of a button.
+
+---
+
+## 🚀 Features
+- Display a random quote from a random quote generator API  
+- Show the author under the quote  
+- Stylish card layout with gradient background  
+- "New Quote" button to generate another  
+
+---
+
+## 📅 Challenge Log
+- **Day 1:** Counter App  
+- **Day 2:** Color Switcher App  
+- **Day 3:** To-Do List App  
+- **Day 4:** Random Quote Generator  
 
 ## Getting Started
 
